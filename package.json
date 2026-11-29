@@ -1,0 +1,25 @@
+{
+  "name": "fincrew",
+  "private": true,
+  "version": "0.1.0",
+  "description": "FinCrew - an AI finance department for tech startups and small corporate groups",
+  "packageManager": "pnpm@9.12.0",
+  "scripts": {
+    "dev": "concurrently -n web,gateway -c cyan,magenta \"pnpm -C apps/web dev\" \"pnpm -C apps/gateway dev\"",
+    "dev:web": "pnpm -C apps/web dev",
+    "dev:gateway": "pnpm -C apps/gateway dev",
+    "seed": "pnpm -C apps/gateway seed",
+    "build": "pnpm -C apps/gateway build && pnpm -C apps/web build",
+    "typecheck": "pnpm -C packages/schema typecheck && pnpm -C apps/gateway typecheck && pnpm -C apps/web typecheck",
+    "test": "pnpm -C apps/gateway test",
+    "meko:check": "pnpm -C apps/gateway meko:check",
+    "meko:setup": "pnpm -C apps/gateway meko:setup"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0",
+    "typescript": "^5.6.3"
+  },
+  "engines": {
+    "node": ">=20.11"
+  }
+}

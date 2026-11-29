@@ -1,0 +1,22 @@
+NIMBUS CLOUD SERVICES
+WeWork Prestige Atlanta, Bengaluru 560001
+GSTIN: 29AABCN5566P1Z4
+
+TAX INVOICE
+
+Invoice No   : SRV-2291
+Invoice Date : 05-11-2026
+Buyer        : Rishi Motors Pvt Ltd
+PO Number    : PO-M-557
+Due Date     : 25-11-2026
+
+----------------------------------------------------------------------
+Description                                             Amount
+----------------------------------------------------------------------
+Managed Kubernetes + object storage, Nov 2026        118,000.00
+----------------------------------------------------------------------
+                                        Taxable Value 118,000.00
+                                        CGST+SGST @18%  21,240.00
+                                        TOTAL          139,240.00
+----------------------------------------------------------------------
+Payment terms: 15 days.

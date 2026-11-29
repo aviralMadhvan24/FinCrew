@@ -1,0 +1,15 @@
+NIMBUS CLOUD SERVICES
+GSTIN: 29AABCN5566P1Z4
+
+TAX INVOICE
+
+Invoice No   : SRV-7781
+Invoice Date : 12-11-2026
+Buyer        : Volt Scooters Pvt Ltd
+Due Date     : 27-11-2026
+
+Description: Managed Postgres + CDN, Nov 2026              89,000.00
+                                        Taxable Value      89,000.00
+                                        CGST+SGST @18%     16,020.00
+                                        TOTAL             105,020.00
+Payment terms: 15 days.

@@ -1,0 +1,24 @@
+STEELCRAFT LAMINATIONS
+Peenya Industrial Estate, Bengaluru 560058
+GSTIN: 29AADFS9988K1ZB
+
+TAX INVOICE
+
+Invoice No   : SCL-9901
+Invoice Date : 10-11-2026
+Buyer        : Rishi Motors Pvt Ltd
+Buyer GSTIN  : 29AABCR1234M1Z5
+PO Number    : PO-M-556
+Due Date     : 10-12-2026
+
+----------------------------------------------------------------------
+Description                          Qty      Rate        Amount
+----------------------------------------------------------------------
+Stator laminations, 0.35mm           8,000    62.00      496,000.00
+Rotor stack machining                  620   200.00      124,000.00
+----------------------------------------------------------------------
+                                        Taxable Value    620,000.00
+                                        CGST+SGST @ 18%  111,600.00
+                                        TOTAL            731,600.00
+----------------------------------------------------------------------
+Payment terms: 45 days. Goods received note GRN-M-5512 enclosed.

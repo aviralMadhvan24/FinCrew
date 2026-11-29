@@ -1,0 +1,27 @@
+AMARA CELLS PRIVATE LIMITED
+Plot 44, Chakan Industrial Area, Pune 410501
+GSTIN: 27AAACA4321C1Z9    PAN: AAACA4321C
+
+TAX INVOICE
+
+Invoice No   : INV-1042
+Invoice Date : 24-11-2026
+Buyer        : Volt Scooters Pvt Ltd, Bengaluru
+Buyer GSTIN  : 29AAGCV8765S1Z2
+PO Number    : PO-S-311
+Due Date     : 24-12-2026
+
+----------------------------------------------------------------------
+Description                          Qty      Rate        Amount
+----------------------------------------------------------------------
+18650 Li-ion cells, grade A         12,000    52.50      630,000.00
+Battery pack assembly (48V 30Ah)        60   3,500.00    210,000.00
+----------------------------------------------------------------------
+                                        Taxable Value    840,000.00
+                                        IGST @ 18%       151,200.00
+                                        TOTAL            991,200.00
+----------------------------------------------------------------------
+
+Payment terms: 30 days from invoice date.
+Early settlement terms as per supply agreement clause 7.2.
+Bank: Amara Cells Pvt Ltd, HDFC Bank, A/c ****8891, IFSC HDFC0000412

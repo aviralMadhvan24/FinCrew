@@ -1,0 +1,15 @@
+VAHAN LOGISTICS
+GSTIN: 29AAECV1122L1Z7
+
+TAX INVOICE
+
+Invoice No   : LOG-5521
+Invoice Date : 15-11-2026
+Buyer        : Volt Scooters Pvt Ltd
+PO Number    : PO-S-313
+Due Date     : 15-12-2026
+
+Description: Outbound freight, 42 consignments            145,000.00
+                                        Taxable Value     145,000.00
+                                        CGST+SGST @18%     26,100.00
+                                        TOTAL             171,100.00

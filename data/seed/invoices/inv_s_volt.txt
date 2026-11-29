@@ -1,0 +1,21 @@
+VOLT SPARES TRADING
+Shop 7, Transport Nagar, Bengaluru
+GSTIN: 29AAZCV0001X1Z8
+
+INVOICE
+
+Invoice No   : VST-0013
+Invoice Date : 23-11-2026
+Buyer        : Volt Scooters Pvt Ltd
+Due Date     : 30-11-2026
+
+----------------------------------------------------------------------
+Description                                             Amount
+----------------------------------------------------------------------
+Scooter spares - urgent supply                       360,000.00
+----------------------------------------------------------------------
+                                        Taxable Value 360,000.00
+                                        IGST @ 18%     64,800.00
+                                        TOTAL         424,800.00
+----------------------------------------------------------------------
+Same-day payment requested. No PO raised.

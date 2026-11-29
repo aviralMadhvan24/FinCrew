@@ -1,0 +1,61 @@
+# Optional infrastructure. FinCrew runs without any of this (SQLite + in-process
+# graph + in-process event bus). Bring this up when you want the production-shaped
+# stack from the spec: Postgres ledger, Neo4j risk graph, Redpanda (Kafka), Redis.
+#
+#   docker compose -f infra/docker-compose.yml up -d
+#   DATABASE_URL=postgres://fincrew:fincrew@localhost:5432/fincrew pnpm seed
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: fincrew-postgres
+    environment:
+      POSTGRES_USER: fincrew
+      POSTGRES_PASSWORD: fincrew
+      POSTGRES_DB: fincrew
+    ports:
+      - "5432:5432"
+    volumes:
+      - fincrew-pg:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U fincrew -d fincrew"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  neo4j:
+    image: neo4j:5-community
+    container_name: fincrew-neo4j
+    environment:
+      NEO4J_AUTH: neo4j/fincrew_dev
+      NEO4J_PLUGINS: '["graph-data-science"]'
+    ports:
+      - "7474:7474"
+      - "7687:7687"
+    volumes:
+      - fincrew-neo4j:/data
+
+  redpanda:
+    image: redpandadata/redpanda:v24.2.7
+    container_name: fincrew-redpanda
+    command:
+      - redpanda
+      - start
+      - --smp=1
+      - --overprovisioned
+      - --node-id=0
+      - --kafka-addr=PLAINTEXT://0.0.0.0:29092,OUTSIDE://0.0.0.0:9092
+      - --advertise-kafka-addr=PLAINTEXT://redpanda:29092,OUTSIDE://localhost:9092
+      - --check=false
+    ports:
+      - "9092:9092"
+
+  redis:
+    image: redis:7-alpine
+    container_name: fincrew-redis
+    ports:
+      - "6379:6379"
+
+volumes:
+  fincrew-pg:
+  fincrew-neo4j:
